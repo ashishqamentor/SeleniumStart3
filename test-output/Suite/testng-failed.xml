@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="country" value="Finland"/>
+    <parameter name="visible" value="Option3"/>
+    <parameter name="index" value="2"/>
+    <parameter name="value" value="option1"/>
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="SeleniumStart.TestngDemo">
+        <methods>
+          <include name="terminate"/>
+          <include name="selectEx"/>
+          <include name="initialize"/>
+        </methods>
+      </class> <!-- SeleniumStart.TestngDemo -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
